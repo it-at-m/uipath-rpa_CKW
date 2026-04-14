@@ -1,0 +1,6 @@
+{
+  "Name": "rpa_015_CKW_dispatcher",
+  "ProjectType": "Process",
+  "Description": "Modified Robotic Enterprise Framework ",
+  "MainFile": "Main.xaml"
+}
